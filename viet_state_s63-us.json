@@ -2571,7 +2571,7 @@
   [
    "Hesitate379",
    "Lua2",
-   33,
+   34,
    "407945"
   ],
   [
@@ -5001,7 +5001,7 @@
   [
    "PigShark Family",
    "PigShark XIV",
-   27,
+   28,
    "408388"
   ],
   [
@@ -8269,90 +8269,6 @@
    "405134"
   ],
   [
-   "king farshad",
-   "Polis",
-   19,
-   "409451"
-  ],
-  [
-   "king farshad",
-   "TaBriZ",
-   38,
-   "409451"
-  ],
-  [
-   "king farshad",
-   "ajabshir",
-   35,
-   "409451"
-  ],
-  [
-   "king farshad",
-   "bam",
-   34,
-   "409453"
-  ],
-  [
-   "king farshad",
-   "bonab",
-   35,
-   "409450"
-  ],
-  [
-   "king farshad",
-   "kerman",
-   34,
-   "409450"
-  ],
-  [
-   "king farshad",
-   "kordish",
-   41,
-   "409451"
-  ],
-  [
-   "king farshad",
-   "lorish",
-   41,
-   "409451"
-  ],
-  [
-   "king farshad",
-   "maraga",
-   35,
-   "409453"
-  ],
-  [
-   "king farshad",
-   "persian",
-   39,
-   "409451"
-  ],
-  [
-   "king farshad",
-   "sari",
-   35,
-   "409450"
-  ],
-  [
-   "king farshad",
-   "tehran",
-   32,
-   "409718"
-  ],
-  [
-   "king farshad",
-   "turkish",
-   38,
-   "409451"
-  ],
-  [
-   "king farshad",
-   "zabol",
-   34,
-   "409718"
-  ],
-  [
    "meoluoidh91",
    "Bach Thu Nam",
    33,
@@ -9746,7 +9662,7 @@
    27,
    35,
    "wine",
-   34
+   35
   ],
   "406678": [
    "Angaos",
@@ -9768,7 +9684,7 @@
    "Ranoos",
    3,
    32,
-   39,
+   40,
    "wine",
    35
   ],
@@ -11196,38 +11112,6 @@
    "crystal",
    32
   ],
-  "409450": [
-   "Zhibaios",
-   34,
-   13,
-   42,
-   "wine",
-   37
-  ],
-  "409451": [
-   "Moosios",
-   35,
-   12,
-   42,
-   "marble",
-   36
-  ],
-  "409453": [
-   "Criebios",
-   35,
-   13,
-   42,
-   "sulfur",
-   36
-  ],
-  "409718": [
-   "Cilios",
-   41,
-   10,
-   42,
-   "crystal",
-   36
-  ],
   "411026": [
    "Kimoetia",
    82,
@@ -11261,7 +11145,7 @@
    35
   ]
  },
- "map_read": 1798096191,
+ "map_read": 1798123926,
  "players": [
   "A34",
   "Age of Empires",
@@ -11402,7 +11286,6 @@
   "ioe",
   "khang0904oneway",
   "khn337",
-  "king farshad",
   "meoluoidh91",
   "mr0794",
   "sand",
@@ -11413,7 +11296,7 @@
   "tuphuongcan",
   "viet hong"
  ],
- "scan_seen": 1798092591,
+ "scan_seen": 1798116726,
  "seeded": true,
  "world": "Theseus"
 }
